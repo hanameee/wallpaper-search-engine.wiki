@@ -26,7 +26,7 @@
 
 +) React 함수형 컴포넌트를 사용하고, 원격에서 fetch해오는 서버 상태가 많다면? [swr](https://swr.vercel.app/ko), [react-query](https://react-query.tanstack.com/)로 서버 상태 관리하기
 
-## 배경화면 검색 기능
+# 배경화면 검색 기능
 
 * URL의 구조: https://developer.mozilla.org/ko/docs/Learn/Common_questions/What_is_a_URL
 
