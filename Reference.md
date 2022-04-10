@@ -25,3 +25,11 @@
 +) 상태 관리 라이브러리로 Redux를 사용한다면? [redux-saga](https://redux-saga.js.org/), [redux-thunk](https://github.com/reduxjs/redux-thunk)
 
 +) React 함수형 컴포넌트를 사용하고, 원격에서 fetch해오는 서버 상태가 많다면? [swr](https://swr.vercel.app/ko), [react-query](https://react-query.tanstack.com/)로 서버 상태 관리하기
+
+## 배경화면 검색 기능
+
+* URL의 구조: https://developer.mozilla.org/ko/docs/Learn/Common_questions/What_is_a_URL
+
+![image](https://user-images.githubusercontent.com/25149664/162634263-4233a8a0-4315-4e19-82fb-ece771d873f7.png)
+
+* https://developer.mozilla.org/ko/docs/Web/API/URLSearchParams
