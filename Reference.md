@@ -1,6 +1,8 @@
 # Open API (Public API) 소개
 
-https://github.com/public-apis/public-apis
+* 소프트웨어 개발자들이 자유롭게 사용 가능한 API
+* 사용이 완전히 자유로운 Open API도 있지만, `OAuth`나 `개인 API key`가 필요한 것들도 존재한다.
+* 사용 가능한 Open API 모음 저장소: https://github.com/public-apis/public-apis
 
 # 비동기 요청 (ajax) 라이브러리 소개
 
