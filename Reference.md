@@ -1,0 +1,24 @@
+# Open API (Public API) 소개
+
+https://github.com/public-apis/public-apis
+
+# 비동기 요청 (ajax) 라이브러리 소개
+
+## fetch API vs axios
+
+상태관리를 위해 사용되는 전통적인 라이브러리
+
+|   | [fetch](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API) | [axios](https://github.com/axios/axios) |
+|---|-------|-------|
+| 설치 필요 여부 |  대부분의 모던 브라우저에 내장되어 있으므로 별도의 설치 불필요     |   설치 필요    |
+| 요청 취소 기능  |   X    |    O   |
+| 요청 timeout 기능  |   X    |   O    |
+| 브라우저 호환성  |  일부 모던 브라우저만 지원   |  우수  |
+| JSON 데이터 변환 |  .json() 메소드 호출 필요   |  자동  |
+
+참고: https://www.geeksforgeeks.org/difference-between-fetch-and-axios-js-for-making-http-requests/
+
+## 기타 라이브러리
+
+* 상태 관리 라이브러리로 Redux를 사용한다면? [redux-saga](https://redux-saga.js.org/), [redux-thunk](https://github.com/reduxjs/redux-thunk)
+* React 함수형 컴포넌트를 사용하고, 원격에서 fetch해오는 서버 상태가 많다면? [swr](https://swr.vercel.app/ko) [react-query](https://react-query.tanstack.com/)
