@@ -8,7 +8,7 @@
 
 ## fetch API vs axios
 
-상태관리를 위해 사용되는 전통적인 라이브러리
+비동기 요청을 위해 대표적으로 사용되는 도구들
 
 |   | [fetch](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API) | [axios](https://github.com/axios/axios) |
 |---|-------|-------|
@@ -22,5 +22,6 @@
 
 ## 기타 라이브러리
 
-* 상태 관리 라이브러리로 Redux를 사용한다면? [redux-saga](https://redux-saga.js.org/), [redux-thunk](https://github.com/reduxjs/redux-thunk)
-* React 함수형 컴포넌트를 사용하고, 원격에서 fetch해오는 서버 상태가 많다면? [swr](https://swr.vercel.app/ko) [react-query](https://react-query.tanstack.com/)
++) 상태 관리 라이브러리로 Redux를 사용한다면? [redux-saga](https://redux-saga.js.org/), [redux-thunk](https://github.com/reduxjs/redux-thunk)
+
++) React 함수형 컴포넌트를 사용하고, 원격에서 fetch해오는 서버 상태가 많다면? [swr](https://swr.vercel.app/ko), [react-query](https://react-query.tanstack.com/)로 서버 상태 관리하기
