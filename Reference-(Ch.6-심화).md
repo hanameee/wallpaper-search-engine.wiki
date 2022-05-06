@@ -77,3 +77,13 @@ How browser rendering works — behind the scenes: https://blog.logrocket.com/ho
 | throttling (쓰로틀링) | 특정 주기 마다 실행될 수 있는 **함수의 실행 횟수**를 제한<br />i.e) 100ms마다 최대 1번만 함수 실행 | 연속적인 상호작용(scroll, resize 등)에 따른 이벤트 처리 (i.e. 무한 스크롤, 진행도 표시 UI) |
 
 참고 예시 (codepen): https://codepen.io/tutsplus/pen/wvgVyJM
+
+# 리팩토링
+
+리팩토링이란? 성능/기능 상의 변경 없이, 가독성을 높이고 유지보수가 용이하도록 코드를 개선하는 작업.
+
+* import 간결화 (index.js 활용 / module alias 활용)
+* 한 컴포넌트는 가급적 한가지 역할을 하도록 하기
+* 기능 별로 파일 분리하기 (유틸, 타입 등)
+* 역할을 잘 드러내는 일관성 있는 네이밍
+* 함께 변경되는 state라면 하나로 묶기
