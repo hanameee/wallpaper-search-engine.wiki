@@ -7,6 +7,8 @@
 
 ## 특징과 사용 예시
 
+[CSS 전처리기](https://developer.mozilla.org/ko/docs/Glossary/CSS_preprocessor)는 추가적인 문법들을 제공해 (Nesting, Mixin, 변수) 보다 확장성 있게 스타일을 작성할 수 있도록 돕고, 각 컴파일러를 통해 변환된 CSS 파일을 제공한다.
+
 > sample.scss
 
 ```scss
