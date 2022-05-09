@@ -90,22 +90,6 @@ function ComponentA() {
 export default ComponentA;
 ```
 
-> ComponentB.js
-
-```js
-import styles from "./styles.module.css";
-
-function ComponentB() {
-	return (
-		<div className={styles.Container}>
-			테스트2
-		</div>
-	);
-}
-
-export default ComponentB;
-```
-
 # CSS-in-JS
 
 ## 등장 이유
